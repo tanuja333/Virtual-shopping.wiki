@@ -26,26 +26,32 @@ To design a walk-in shopping application.
 * The user will be able to measure the size of the laptop like width, length etc by the experience of holding it in hand.
 * The user will be able to distinguish between the weight of the laptop by picking it up in VR.
 ### Proposed AR Workflow:
-## Phase 1
+**Phase 1**
 * Developing an application with inventory of Dell products.
 * Rendering the 3D object and specifications  for each product.(zoom In and Zoom out).
 * Filtering the inventory based on the performance categorization.
 * Directing the purchase button to dell.com website.
-## Phase 2
+**Phase 2**
 * AR camera object for scanning posters/ banners of the product and 3D view configured to it.
 * Integrating AR module to the application in previous phase.
-## Phase 3(future scope)
+**Phase 3(future scope)**
 * AR camera object- scan the actual product and get details of it (image recognition).
 * Voice recognition (input the product name through voice and get the product details).
 * Integrate the application with VR module if possible.
 ### Proposed VR Workflow
-## Phase 1
+**Phase 1**
 * The development of VR module in which user will be able to see the laptop and touch it . The user will get the size feel by touching the edges.
-## Phase 2
+**Phase 2**
 * Development of the VR Gloves with electronic circuit consisting of actuators, capacitors etc. The user will be able to experience the weight of the laptop.
-## Phase 3
+**Phase 3**
 * Integration of the modules for virtualizing the whole experience.
 ### Design Implementation
+![design implementation](https://github.com/tanuja333/Virtual-shopping/blob/master/Design_Virtual_Shopping_AR.png)
+### Required Material
+* AR glasses
+* Smartphone
+* Google Oculus Rift/HTC Vive or any windows VR Headset
+* Leap Motion Controller for Mac or PC
 
 
 
